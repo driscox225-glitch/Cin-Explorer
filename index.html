@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CinéExplorer — Explorateur de films</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container">
+      <h1>🎬 CinéExplorer</h1>
+      <p class="subtitle">Parcourez votre collection de films</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="controls">
+      <input
+        type="search"
+        id="search"
+        placeholder="Rechercher un film..."
+        aria-label="Rechercher un film"
+      />
+      <div class="genre-filters" id="genre-filters" role="tablist"></div>
+    </section>
+
+    <p class="result-count" id="result-count" aria-live="polite"></p>
+    <section class="movie-grid" id="movie-grid" aria-live="polite"></section>
+    <p class="empty-state" id="empty-state" hidden>Aucun film trouvé 😕</p>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>Fait avec ❤️ — CinéExplorer © 2026</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
